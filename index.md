@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Suporte de Berço Babá Eletrônica Giratoria Yoosee** — R$ 18,99 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/gS23IQ9E9)
+- **Suporte Baba Eletronica VB603 Para Berco** — R$ 18,99 | 51% OFF. [Ver na Shopee](https://s.shopee.com.br/BVlSNS3F6)
+- **Quadro Decorativo Placas Racionais Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/80EcmlFkeK)
+- **Quadro Decorativo Placas Tyler, the Creator Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/8VAtNgDqdT)
+- **Quadro Decorativo Placas The Weeknd Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/50b1DFRAjK)
+
 - **Quadro Decorativo Grande Samurai Oriental Moderno Japonês Sala Quarto** — R$ 19,99 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/40iSPJuR76)
 - **Quadro Grande Decorativo Leão Com Coroa Dourada Premium Sala Quarto Escritório** — R$ 19,99 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/2qWV1BGtAz)
 - **Kit 5 Saquinho Saco Maternidade Bebê Organizador Menino Menina** — R$ 12,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/2qWV1DOoNK)
