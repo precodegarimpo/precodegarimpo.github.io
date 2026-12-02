@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Relógio Esportivo Infantil , Relógios Digitais LED Com Pulseira De Silicone À Prova D'água , De Pulso Eletrônico Da Moda** — R$ 11,72 | 68% OFF. [Ver na Shopee](https://s.shopee.com.br/1CPMGjyvv)
+- **Repelente Eletrônico Ultrassônico Portátil Bivolt Silencioso Eficaz Contra Rato Barata Inseto** — R$ 19,99 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/2qWajTmjrj)
+- **Carimbo Sorria sua encomenda chegou 3cmx4cm para sacolas kraft tags personalize sua embalagem** — R$ 14,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLOWD3yNV)
+- **Livro Da Informática ao Céu – 2ª Edição | A História do Beato Carlo Acutis** — R$ 40,89 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/5qACJ05lv3)
+- **Kit 3 Utensílios de Cozinha Silicone Vermelho – Concha Escumadeira Espátula Resistente ao Calor** — R$ 30,90 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/1Lhmwg27IW)
+
 - **Suporte de Berço Babá Eletrônica Giratoria Yoosee** — R$ 18,99 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/gS23IQ9E9)
 - **Suporte Baba Eletronica VB603 Para Berco** — R$ 18,99 | 51% OFF. [Ver na Shopee](https://s.shopee.com.br/BVlSNS3F6)
 - **Quadro Decorativo Placas Racionais Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/80EcmlFkeK)
