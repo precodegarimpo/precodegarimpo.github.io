@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Relógio Digital Anti-Queda Multifuncional Para Meninos E Crianças , Presente Eletrônico De Volta Às Aulas** — R$ 18,05 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/8AY8yQc77b)
+- **Porta Pão Francês Bambu Retrátil Armazenador Pães Bolos Panetones Caixa Organizadora de Pão de Forma** — R$ 79,90 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/AAJDM49Eve)
+- **Bebedouro Eletrônico Polar - Preto - Natural E Gelada** — R$ 440,99 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/5LDxbDmtsI)
+- **Jogo 4 Barra 33CM Suporte Magnético Paredes, Portas,  Facas e  Ferramentas Organizador Utensílios Imã Faqueiro** — R$ 63,00 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/4fyGnvr3N9)
+- **CHAVEIRO PALMEIRAS PERSONALIZE COM SEU NOME E TIMES** — R$ 19,55 | 51% OFF. [Ver na Shopee](https://s.shopee.com.br/W8hqIk2XY)
+
 - **Relógio Esportivo Infantil , Relógios Digitais LED Com Pulseira De Silicone À Prova D'água , De Pulso Eletrônico Da Moda** — R$ 11,72 | 68% OFF. [Ver na Shopee](https://s.shopee.com.br/1CPMGjyvv)
 - **Repelente Eletrônico Ultrassônico Portátil Bivolt Silencioso Eficaz Contra Rato Barata Inseto** — R$ 19,99 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/2qWajTmjrj)
 - **Carimbo Sorria sua encomenda chegou 3cmx4cm para sacolas kraft tags personalize sua embalagem** — R$ 14,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLOWD3yNV)
