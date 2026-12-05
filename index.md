@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Quadro Decorativo Placas Jão Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/AKch8aD3Es)
+- **Quadro Decorativo Placas Arctic Monkeys Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/AUw7KtCPtv)
+- **Quadro Decorativo Placas Olivia Rodrigo Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/1CUpaqOCv)
+- **Suporte de Celular Dobrável Bobino para Tomada Turquesa - Universal e Portátil** — R$ 21,99 | 35% OFF. [Ver na Shopee](https://s.shopee.com.br/8VB1OIRzI4)
+- **Quadros Decorativo Placas Jujutsu Kaisen, Anime, Satoru Gojo, Sukuna, Personagem MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/LpLECp7X1)
+
 - **Fonte Eletrônica 12V 2A 3A 5A e 10A 110V 220V Bivolt** — R$ 19,79 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/AUw3ki75vk)
 - **Kit Cesta Lembrancinha Decorativas de NATAL - Feliz Natal - Centro De mesa Natalino MDF / Decoração - PAPELARIA** — R$ 35,00 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/1qe7S581Kc)
 - **Kit Cesta Lembrancinhas DecorativaS de NATAL - Feliz Natal - Centro De mesa Natalino MDF / Decoração - PAPELARIA** — R$ 35,00 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/2VtoFJ5Tyo)
