@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Adereço Canino De Dupla Ação , PVC Evita Mau Hálito , Brinquedo Para Mastigar Cachorro , Cárie Dentária** — R$ 19,92 | 68% OFF. [Ver na Shopee](https://s.shopee.com.br/4fyLz5UGfN)
+- **Brinquedo Para Mastigar Cachorro , Adereço Canino De Dupla Ação Com Escovação Rápida Azul , Escovar Dentes De Em PVC** — R$ 23,20 | 65% OFF. [Ver na Shopee](https://s.shopee.com.br/1W1KDGgK5w)
+- **Kit 3x Regularize pH Mirai 200g AntiFrizz e Porosidade Alta Com Odor Tech Tecnologia Anti-Odor Mirai** — R$ 66,00 | 58% OFF. [Ver na Shopee](https://s.shopee.com.br/9zzsKsN9f6)
+- **Fonte Eletrônica 12V 2A 3A 5A e 10A Bivolt 110V 220V Plug P4** — R$ 17,89 | 51% OFF. [Ver na Shopee](https://s.shopee.com.br/LpMp9xE0A)
+- **Relógio Eletrônico Multifuncional Para Estudantes Adolescentes** — R$ 10,86 | 47% OFF. [Ver na Shopee](https://s.shopee.com.br/9V3bk0se1K)
+
 - **Quadro Decorativo Placas Jão Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/AKch8aD3Es)
 - **Quadro Decorativo Placas Arctic Monkeys Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/AUw7KtCPtv)
 - **Quadro Decorativo Placas Olivia Rodrigo Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 15,99 | 38% OFF. [Ver na Shopee](https://s.shopee.com.br/1CUpaqOCv)
