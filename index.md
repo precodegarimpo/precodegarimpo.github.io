@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Farol Palio G3 2003 A 2014 Máscara Cromada Aro Preto** — R$ 273,90 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/8fUWgx65D6)
+- **Kit Cozinha Inox 2 Peças – Carretilha Dupla para Massas e Plaina de Queijo Utensílios Profissional** — R$ 14,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/30q9wV6X8l)
+- **Farol De Milha S10 Blazer 2006 2007 2008 2009 2010 2011** — R$ 64,90 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/8pnwtG5Rs9)
+- **Maletinha Lembrancinha Enfeites de NATAL - Feliz Natal - Vários Modelos Kit Maletinha Presente MDF / Decoração De Natal** — R$ 35,00 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/7VIZIoSGDx)
+- **Sérum Leave-in com Tecnologia Ativada por Calor para Efeito Liso, Antifrizz, L'Oréal Paris Elseve Liso dos Sonhos 100ml** — R$ 32,90 | 47% OFF. [Ver na Shopee](https://s.shopee.com.br/30q9wSXjNA)
+
 - **Adereço Canino De Dupla Ação , PVC Evita Mau Hálito , Brinquedo Para Mastigar Cachorro , Cárie Dentária** — R$ 19,92 | 68% OFF. [Ver na Shopee](https://s.shopee.com.br/4fyLz5UGfN)
 - **Brinquedo Para Mastigar Cachorro , Adereço Canino De Dupla Ação Com Escovação Rápida Azul , Escovar Dentes De Em PVC** — R$ 23,20 | 65% OFF. [Ver na Shopee](https://s.shopee.com.br/1W1KDGgK5w)
 - **Kit 3x Regularize pH Mirai 200g AntiFrizz e Porosidade Alta Com Odor Tech Tecnologia Anti-Odor Mirai** — R$ 66,00 | 58% OFF. [Ver na Shopee](https://s.shopee.com.br/9zzsKsN9f6)
