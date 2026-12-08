@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Estojo Infantil Menina Duplo Princesa Frozen Escolar com Glitter** — R$ 29,90 | 57% OFF. [Ver na Shopee](https://s.shopee.com.br/80Epti95r0)
+- **Roteador Tp Link Ex521 Ax3000 Wifi 6 Dual Band Gigabit EasyMesh Internet Residencial Comercial** — R$ 249,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/4B27KbTI0J)
+- **Bandejas Natalinas Feliz Natal - Kit Lembrancinha - Decoração de Natal / Enfeites de Natal - Natalinos / Lembrancinhas** — R$ 27,49 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9a8qil15)
+- **Kit Cesta Lembrancinha Decorativa de NATAL - Feliz Natal - Centro De mesa Natalino Em MDF / Decoração - PAPELARIA** — R$ 37,10 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/6L6bufWhas)
+- **Kit Cesta Lembrancinha Decorativa de NATAL - Feliz Natal - Centro De mesa Natalino -  MDF / Decoração - PAPELARIA** — R$ 35,00 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/7pvPhQQzY3)
+
 - **Farol Palio G3 2003 A 2014 Máscara Cromada Aro Preto** — R$ 273,90 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/8fUWgx65D6)
 - **Kit Cozinha Inox 2 Peças – Carretilha Dupla para Massas e Plaina de Queijo Utensílios Profissional** — R$ 14,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/30q9wV6X8l)
 - **Farol De Milha S10 Blazer 2006 2007 2008 2009 2010 2011** — R$ 64,90 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/8pnwtG5Rs9)
