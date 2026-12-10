@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Caixa Universal Veludo Para Brinco e Pingente Caixinha de Presente 6cmX5cm** — R$ 12,60 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/3VmTnGvlvv)
+- **Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna** — R$ 117,86 | 58% OFF. [Ver na Shopee](https://s.shopee.com.br/LpS1RhI91)
+- **Caixa Estojo Caixinha de Veludo para joias - brincos e colar - Preta** — R$ 11,90 | 53% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLamnsbEy)
+- **4 ganchos 3 clipes-Aço inoxidável Suporte Vassoura Organizador De Ambiente Suporte Parede Multiuso** — R$ 26,90 | 46% OFF. [Ver na Shopee](https://s.shopee.com.br/5LE7ydonDa)
+- ** Relógio Eletrônico LED Astronauta Trendy Novo para Crianças e Estudantes - Recursos de Luz Noturna Bestseller** — R$ 17,42 | 44% OFF. [Ver na Shopee](https://s.shopee.com.br/7fc2kuxQpS)
+
 - **Estojo Infantil Menina Duplo Princesa Frozen Escolar com Glitter** — R$ 29,90 | 57% OFF. [Ver na Shopee](https://s.shopee.com.br/80Epti95r0)
 - **Roteador Tp Link Ex521 Ax3000 Wifi 6 Dual Band Gigabit EasyMesh Internet Residencial Comercial** — R$ 249,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/4B27KbTI0J)
 - **Bandejas Natalinas Feliz Natal - Kit Lembrancinha - Decoração de Natal / Enfeites de Natal - Natalinos / Lembrancinhas** — R$ 27,49 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9a8qil15)
