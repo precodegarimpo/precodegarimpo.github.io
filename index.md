@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Tênis Infantil Kidy Original Energy Menina Tecnologia Respitec Confortável Esportivo Antiderrapante** — R$ 59,99 | 62% OFF. [Ver na Shopee](https://s.shopee.com.br/LpToBfkQw)
+- **Zif Limpa Máquina de Lavar Roupas 12 Pastilhas Lavadoras Frontal e Superior Com Tecnologia Cleantec Kit 12 Unidades** — R$ 29,56 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/4Vf2lqcwnC)
+- **Kit 18 Faca Garfo Colher De Jantar Aço Inoxidável Prata Polimento Tecnologia Casa Cozinha Utensílios De Mesa** — R$ 31,59 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/1BOanipdZ0)
+- **Novo 1 peça de faixa de LED 30CM 45CM 60CM Luz Diurna Impermeável Fonte de Luz para Carro DC12V Luz de Estacionamento** — R$ 13,76 | 57% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLcZc21Lv)
+- **TIMES CHAVEIROS PERSONALIZE COM SEU NOME E TIME DO CORAÇÃO** — R$ 19,95 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/AUwFuubMkQ)
+
 - **Caixa Universal Veludo Para Brinco e Pingente Caixinha de Presente 6cmX5cm** — R$ 12,60 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/3VmTnGvlvv)
 - **Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna** — R$ 117,86 | 58% OFF. [Ver na Shopee](https://s.shopee.com.br/LpS1RhI91)
 - **Caixa Estojo Caixinha de Veludo para joias - brincos e colar - Preta** — R$ 11,90 | 53% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLamnsbEy)
