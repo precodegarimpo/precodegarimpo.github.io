@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Jaqueta Fitness Feminina Poliamida Premium Modeladora Não Transparente UV50  Tecnologia Premium** — R$ 69,50 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/2qWommWEMf)
+- **1 Kit Carteira Anti Furto Homem Preta Qualidade Premium Tecnologia Anti Rfid Capacidade Máxima Ultra Fina Portátil** — R$ 17,99 | 55% OFF. [Ver na Shopee](https://s.shopee.com.br/50bJMlb2mN)
+- **Suporte Articulável Baba Eletrônica Universal c/ Rosca Vários Modelos até 180 graus** — R$ 19,99 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/8KrlKxmnFL)
+- **Roteador Tp Link Ex521 Wifi 6 Ax3000 Gigabit 4 Antenas Internet Rapida Casa Escritorio Home Office** — R$ 249,90 | 44% OFF. [Ver na Shopee](https://s.shopee.com.br/1gKsyFTQSA)
+- **Kit  Cabide Plástico Acrílico Transparente Adulto Organizador Resistente Cristal** — R$ 49,90 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/6q2xY9KvkM)
+
 - **Tênis Infantil Kidy Original Energy Menina Tecnologia Respitec Confortável Esportivo Antiderrapante** — R$ 59,99 | 62% OFF. [Ver na Shopee](https://s.shopee.com.br/LpToBfkQw)
 - **Zif Limpa Máquina de Lavar Roupas 12 Pastilhas Lavadoras Frontal e Superior Com Tecnologia Cleantec Kit 12 Unidades** — R$ 29,56 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/4Vf2lqcwnC)
 - **Kit 18 Faca Garfo Colher De Jantar Aço Inoxidável Prata Polimento Tecnologia Casa Cozinha Utensílios De Mesa** — R$ 31,59 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/1BOanipdZ0)
