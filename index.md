@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit Quadros Futebol Jogadores MDF Preto 3mm Decoração Esportiva Para Quarto Sala Escritório ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDVFSgKGk)
+- **Kit Decorativo Gamer Game Over Controle Símbolos MDF Preto 3mm Para Quarto Sala Escritório Parede ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLjEWr6BE)
+- **Kit 3 Espátula Inox 15cm Raspador de Massa com Cabo Tubular Cozinha Profissional e Doméstica** — R$ 31,80 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/AKcwNWr41e)
+- **Kit 36 Garfo De Jantar Aço Inoxidável Prata Polimento Tecnologia Casa Cozinha Utensílios De Mesa** — R$ 58,99 | 51% OFF. [Ver na Shopee](https://s.shopee.com.br/8KrrzM78yU)
+- **Kit 12 Colher De Jantar Aço Inoxidável Prata Polimento Tecnologia Casa Cozinha Utensílios De Mesa** — R$ 20,88 | 48% OFF. [Ver na Shopee](https://s.shopee.com.br/80F1ak8PeO)
+
 - **Jaqueta Fitness Feminina Poliamida Premium Modeladora Não Transparente UV50  Tecnologia Premium** — R$ 69,50 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/2qWommWEMf)
 - **1 Kit Carteira Anti Furto Homem Preta Qualidade Premium Tecnologia Anti Rfid Capacidade Máxima Ultra Fina Portátil** — R$ 17,99 | 55% OFF. [Ver na Shopee](https://s.shopee.com.br/50bJMlb2mN)
 - **Suporte Articulável Baba Eletrônica Universal c/ Rosca Vários Modelos até 180 graus** — R$ 19,99 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/8KrlKxmnFL)
