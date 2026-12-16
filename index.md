@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Quadro Decorativo para parede Família | em MDF 3mm Preto** — R$ 15,90 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/9fNFaK6Of2)
+- **Fonte Eletronica 12V 2A, 3A, 5A E 10A Bivolt 110V 220V  Plug P4 Alta Performace** — R$ 19,99 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/80F3yKUC08)
+- **Esteira Porta Copo Para Sofá Em Mdf Suporte Copo Braço Sofá** — R$ 17,94 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDXcXWM9a)
+- **Suporte de Berço para Babá Eletrônica Motorola VM483** — R$ 18,99 | 42% OFF. [Ver na Shopee](https://s.shopee.com.br/60TxDbtYtT)
+- **Bandeja Decorativa Redonda Home Decoração de Mesa Utilidades Domesticas Organização Porta Joias Bandeja Minimalista** — R$ 19,99 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/5qAZOLGRVE)
+
 - **Kit 3 Quadros Fé Amor MDF Preto 3mm Com Coração Decorativo Para Quarto Sala Escritório Parede ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9lqNeQFp)
 - **Roteador Tp Link Ex521 Wifi 6 Dual Band Ax3000 4 Antenas EasyMesh Cobertura Wifi Casa Grande** — R$ 249,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/7VIkzp1W6T)
 - **Porta Chaves Palavra Gratidão Decorativo Com Ganchos Mdf 3mm** — R$ 15,90 | 47% OFF. [Ver na Shopee](https://s.shopee.com.br/6fje0nnV6r)
