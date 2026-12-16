@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit 3 Quadros Fé Amor MDF Preto 3mm Com Coração Decorativo Para Quarto Sala Escritório Parede ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9lqNeQFp)
+- **Roteador Tp Link Ex521 Wifi 6 Dual Band Ax3000 4 Antenas EasyMesh Cobertura Wifi Casa Grande** — R$ 249,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/7VIkzp1W6T)
+- **Porta Chaves Palavra Gratidão Decorativo Com Ganchos Mdf 3mm** — R$ 15,90 | 47% OFF. [Ver na Shopee](https://s.shopee.com.br/6fje0nnV6r)
+- **Roteador Wireless Tp Link Ex521 Wifi 6 Ax3000 3000Mbps Dual Band 2 4Ghz 5Ghz Portas Gigabit** — R$ 249,90 | 42% OFF. [Ver na Shopee](https://s.shopee.com.br/9KkPBBhL3J)
+- **Suporte Baba Eletronica Para Berço + Suporte para Tela Monitor** — R$ 22,00 | 44% OFF. [Ver na Shopee](https://s.shopee.com.br/9pgfmeey7E)
+
 - **Kit Quadros Futebol Jogadores MDF Preto 3mm Decoração Esportiva Para Quarto Sala Escritório ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDVFSgKGk)
 - **Kit Decorativo Gamer Game Over Controle Símbolos MDF Preto 3mm Para Quarto Sala Escritório Parede ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLjEWr6BE)
 - **Kit 3 Espátula Inox 15cm Raspador de Massa com Cabo Tubular Cozinha Profissional e Doméstica** — R$ 31,80 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/AKcwNWr41e)
