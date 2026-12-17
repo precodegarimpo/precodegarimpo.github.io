@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit 2 Peças Escumadeira e Concha de Silicone Premium Vermelha– Utensílios de Cozinha Resistente ao Calor** — R$ 21,90 | 78% OFF. [Ver na Shopee](https://s.shopee.com.br/8VBLxYmxQg)
+- **Kit 2 Peças Escumadeira e Concha de Silicone Premium Preta – Utensílios de Cozinha Resistente ao Calor** — R$ 21,80 | 78% OFF. [Ver na Shopee](https://s.shopee.com.br/907cYTl3Pr)
+- **Kit 2 Suporte Teclado Acrílico Informática Design Ergonômico Confortável Escritório Elevado** — R$ 45,99 | 42% OFF. [Ver na Shopee](https://s.shopee.com.br/7fcEy37KC7)
+- **Kit 2 Suporte Teclado Acrílico Design Ergonômico Confortável Escritório Elevado Informática** — R$ 45,99 | 42% OFF. [Ver na Shopee](https://s.shopee.com.br/5VXkO4FZai)
+- **Suporte Teclado Em Acrílico Design Ergonômico Organização Durável Escritório Informática** — R$ 32,99 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/3g66ChMYJi)
+
 - **Quadro Decorativo para parede Família | em MDF 3mm Preto** — R$ 15,90 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/9fNFaK6Of2)
 - **Fonte Eletronica 12V 2A, 3A, 5A E 10A Bivolt 110V 220V  Plug P4 Alta Performace** — R$ 19,99 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/80F3yKUC08)
 - **Esteira Porta Copo Para Sofá Em Mdf Suporte Copo Braço Sofá** — R$ 17,94 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDXcXWM9a)
