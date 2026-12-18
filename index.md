@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit Cantinho da Bebida 4 Peças  mdf 3mm acompanha dupla face** — R$ 16,90 | 43% OFF. [Ver na Shopee](https://s.shopee.com.br/1CpOyZLII)
+- **Quadro Decorativo Grande Carta Baralho Ás De copas Moderno Sala Quarto** — R$ 19,99 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/AAJbVf9uH8)
+- **Quadro Decorativo Vazado Coração Geométrico MDF 3mm** — R$ 16,90 | 32% OFF. [Ver na Shopee](https://s.shopee.com.br/8AYX7zHWKY)
+- **Porta Filtro Café 102 e 103 Suporte Moderno para Coador de Papel Organizador Decorativo Para Cozinha** — R$ 17,85 | 31% OFF. [Ver na Shopee](https://s.shopee.com.br/BWE2FIgKm)
+- **Tag Redonda 5x5cm Personalizada Frente e Verso Alta Qualidade para Lembrancinhas Brindes e Produtos** — R$ 40,09 | 30% OFF. [Ver na Shopee](https://s.shopee.com.br/3VmhZNrcl6)
+
 - **Kit 2 Peças Escumadeira e Concha de Silicone Premium Vermelha– Utensílios de Cozinha Resistente ao Calor** — R$ 21,90 | 78% OFF. [Ver na Shopee](https://s.shopee.com.br/8VBLxYmxQg)
 - **Kit 2 Peças Escumadeira e Concha de Silicone Premium Preta – Utensílios de Cozinha Resistente ao Calor** — R$ 21,80 | 78% OFF. [Ver na Shopee](https://s.shopee.com.br/907cYTl3Pr)
 - **Kit 2 Suporte Teclado Acrílico Informática Design Ergonômico Confortável Escritório Elevado** — R$ 45,99 | 42% OFF. [Ver na Shopee](https://s.shopee.com.br/7fcEy37KC7)
