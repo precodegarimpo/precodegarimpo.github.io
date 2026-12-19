@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit Quadros Mãe Coração MDF Preto 3mm Decoração Afetiva Para Sala Quarto Escritório Parede ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/2LaliRroL6)
+- **Carimbo Obrigada 4cmx4cm para sacolas kraft tags personalize sua embalagem** — R$ 14,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/AUwTRS5GBb)
+- **Kit 4 Carimbos Hamburgueria Lanches hamburguer para sacola saco kraft delivery tags** — R$ 37,90 | 49% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9shyXB3g)
+- **Escovinha Desentope Chuveiro Mini Limpador de Celular Escova Multifuncional Fogão Utilidades Domésticas Limpeza de Furos** — R$ 10,37 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/AKd3F9f1Um)
+- **Cadeira de Escritorio Presidente Reclinavel Home Office Até 150kg Giratória Apoio Braço Encosto Cabeça Suporte Coluna** — R$ 429,40 | 49% OFF. [Ver na Shopee](https://s.shopee.com.br/3LTIuHWXip)
+
 - **Kit Cantinho da Bebida 4 Peças  mdf 3mm acompanha dupla face** — R$ 16,90 | 43% OFF. [Ver na Shopee](https://s.shopee.com.br/1CpOyZLII)
 - **Quadro Decorativo Grande Carta Baralho Ás De copas Moderno Sala Quarto** — R$ 19,99 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/AAJbVf9uH8)
 - **Quadro Decorativo Vazado Coração Geométrico MDF 3mm** — R$ 16,90 | 32% OFF. [Ver na Shopee](https://s.shopee.com.br/8AYX7zHWKY)
