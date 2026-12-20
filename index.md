@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Camiseta Faculdade Meme "Garoto Programa" TI Informática Programador** — R$ 29,79 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/4qI3aqUtlT)
+- **PRESENTE DO BOTAFOGO CHAVEIRO PERSONALIZADO COM SEU NOME E TIME DO CORAÇÃO** — R$ 19,95 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDdisTcYt)
+- **Kit 2 Peças Inox – Colher de Arroz Inox + Concha de Feijão Inox Cozinha** — R$ 15,80 | 49% OFF. [Ver na Shopee](https://s.shopee.com.br/80F5MdorRZ)
+- **12 Peças Garfo Aço Inox Prata Restaurante Faqueiro Polimento Tecnologia Cozinha Aparelho** — R$ 21,59 | 46% OFF. [Ver na Shopee](https://s.shopee.com.br/8Ks0TGqRPf)
+- **Macaquinho Fitness Tecido 50uv+ com a mais nova tecnologia de modelagem e 0 transparência** — R$ 41,20 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDdirC0u1)
+
 - **Kit Quadros Mãe Coração MDF Preto 3mm Decoração Afetiva Para Sala Quarto Escritório Parede ** — R$ 14,70 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/2LaliRroL6)
 - **Carimbo Obrigada 4cmx4cm para sacolas kraft tags personalize sua embalagem** — R$ 14,90 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/AUwTRS5GBb)
 - **Kit 4 Carimbos Hamburgueria Lanches hamburguer para sacola saco kraft delivery tags** — R$ 37,90 | 49% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9shyXB3g)
