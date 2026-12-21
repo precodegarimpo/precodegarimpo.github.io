@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Blusa Térmica Infantil Flanelada – Segunda Pele com Alta Elasticidade e Tecnologia Fresh Dry** — R$ 32,94 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/1LiI03cDAl)
+- **Kit 3 Utensílios de Cozinha Silicone Preto – Concha Escumadeira Espátula Resistente ao Calor** — R$ 30,90 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/50baN2Mf6F)
+- **Kit 2 Peças Colher e Concha de Silicone Premium Vermelha – Utensílios de Cozinha Resistente ao Calor** — R$ 21,90 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/3VmmaHSN92)
+- **Suporte Clip Câmera Intelbras IM4C Babá Eletronica Berço** — R$ 19,99 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/1LiI0IwYFR)
+- **Suporte de Berço para Babá Eletrônica Taktark Bm813/812/915** — R$ 18,99 | 36% OFF. [Ver na Shopee](https://s.shopee.com.br/1W1iCbvuuS)
+
 - **Camiseta Faculdade Meme "Garoto Programa" TI Informática Programador** — R$ 29,79 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/4qI3aqUtlT)
 - **PRESENTE DO BOTAFOGO CHAVEIRO PERSONALIZADO COM SEU NOME E TIME DO CORAÇÃO** — R$ 19,95 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDdisTcYt)
 - **Kit 2 Peças Inox – Colher de Arroz Inox + Concha de Feijão Inox Cozinha** — R$ 15,80 | 49% OFF. [Ver na Shopee](https://s.shopee.com.br/80F5MdorRZ)
