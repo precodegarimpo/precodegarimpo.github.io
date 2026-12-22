@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit 3 Quadros Futebol MDF Preto 3mm Camisa 10 Chuteira Atleta Para Quarto Sala Escritório ** — R$ 14,97 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9xdJWl3N)
+- **Kit 10 Abraçadeiras Organizadoras de Cabos 15 cm com Fecho de Contato Reutilizável** — R$ 19,97 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/3qPeQYXjXS)
+- **tema : ALERQUINA MD1 kit lembrancinha com  200/100 ITENS SEM/COM NOME - ENVIO IMEDIATO** — R$ 17,31 | 44% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLv1SAeEn)
+- **Quadro Placas Decorativas Justin Bieber  Discografia Album em MDF 30x20cm Full HD** — R$ 15,90 | 41% OFF. [Ver na Shopee](https://s.shopee.com.br/gSceiObgR)
+- **Calça Térmica Masculina Segunda Pele Com Braguilha E Cós Elástico Duplo E Tecnologia Anti Odor** — R$ 34,00 | 36% OFF. [Ver na Shopee](https://s.shopee.com.br/8AYaGxr4ka)
+
 - **Blusa Térmica Infantil Flanelada – Segunda Pele com Alta Elasticidade e Tecnologia Fresh Dry** — R$ 32,94 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/1LiI03cDAl)
 - **Kit 3 Utensílios de Cozinha Silicone Preto – Concha Escumadeira Espátula Resistente ao Calor** — R$ 30,90 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/50baN2Mf6F)
 - **Kit 2 Peças Colher e Concha de Silicone Premium Vermelha – Utensílios de Cozinha Resistente ao Calor** — R$ 21,90 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/3VmmaHSN92)
