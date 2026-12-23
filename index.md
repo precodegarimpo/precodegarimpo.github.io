@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Conjunto saleiro e pimenteiro de vidro preto e branco 2 peças** — R$ 23,89 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/A00JMRsrIp)
+- **Brinquedo Lesma Caracol Lagarta De Minhocas Alivia o Estresse** — R$ 15,00 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/A00JMPtfN6)
+- **Bichos De Apertar Squish Cachorro Antistress Squish Squishy Grande Sensorial Brinquedo De Apertar Anti Stress Fidget Toy** — R$ 22,98 | 62% OFF. [Ver na Shopee](https://s.shopee.com.br/9pgtA6uIi3)
+- **Kit 5 Potes Herméticos Vidro Tampa Bambu Condimentos Organizador Temperos Alimentos Porta Mantimento** — R$ 80,90 | 59% OFF. [Ver na Shopee](https://s.shopee.com.br/1gLBR8OaCz)
+- **BOTAFOGO CHAVEIRO PERSONALIZADO NOME E TIME FAVORITO GRAVAMOS SEU NOME** — R$ 19,95 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/3qPg17GKoC)
+
 - **Kit 3 Quadros Futebol MDF Preto 3mm Camisa 10 Chuteira Atleta Para Quarto Sala Escritório ** — R$ 14,97 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/3B9xdJWl3N)
 - **Kit 10 Abraçadeiras Organizadoras de Cabos 15 cm com Fecho de Contato Reutilizável** — R$ 19,97 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/3qPeQYXjXS)
 - **tema : ALERQUINA MD1 kit lembrancinha com  200/100 ITENS SEM/COM NOME - ENVIO IMEDIATO** — R$ 17,31 | 44% OFF. [Ver na Shopee](https://s.shopee.com.br/4LLv1SAeEn)
