@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Kit de utilidades domésticas para cozinha com 2 amoladores de facas + peneira em aço inox** — R$ 9,00 | 85% OFF. [Ver na Shopee](https://s.shopee.com.br/7pvqMXM0i3)
+- **Kit Colher de Silicone Linha Utensílios de cozinha Macio e Resistente Variáveis Utilidade Domestica** — R$ 19,39 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/70MjN0PBOw)
+- **Kit Descanso de Panela MDF Redondo Quadrado Octogonal Protetor para Mesa Antiderrapante Panela Travessa** — R$ 17,98 | 65% OFF. [Ver na Shopee](https://s.shopee.com.br/5VXvaFm9Fg)
+- **Saquinhos de Veludo Tamanho 7 X 6 cm - joias - presentes Cores Preto Brincos Pulseiras** — R$ 8,90 | 55% OFF. [Ver na Shopee](https://s.shopee.com.br/1W1mouNiaN)
+- **Estojo Escolar Organizador Material Escolar Faculdade Resistente** — R$ 59,90 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/80FGYqyyOT)
+
 - **Conjunto saleiro e pimenteiro de vidro preto e branco 2 peças** — R$ 23,89 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/A00JMRsrIp)
 - **Brinquedo Lesma Caracol Lagarta De Minhocas Alivia o Estresse** — R$ 15,00 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/A00JMPtfN6)
 - **Bichos De Apertar Squish Cachorro Antistress Squish Squishy Grande Sensorial Brinquedo De Apertar Anti Stress Fidget Toy** — R$ 22,98 | 62% OFF. [Ver na Shopee](https://s.shopee.com.br/9pgtA6uIi3)
