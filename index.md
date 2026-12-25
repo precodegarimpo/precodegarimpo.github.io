@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Cabo USB Tipo B 5 Metros Impressora Scanner Interface de áudio Bateria Eletrônica Teclado Piano Premium** — R$ 9,90 | 73% OFF. [Ver na Shopee](https://s.shopee.com.br/9KkfkAusTS)
+- **Cabo USB Tipo B 5 metros para Impressora Scanner Multifuncional Bateria Eletrônica Teclado** — R$ 19,90 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/9V45wTuF8V)
+- **Suporte de Baba Eletrônica Para Berço Camera Yoosee 360 Giratória Baby Monitor VB603 Taktark Bm813 Intelbras IM4C** — R$ 22,90 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/8VBYkdy3A9)
+- **PRESENTE BRINDE SANTOS CHAVEIRO PERSONALIZADO SEU NOME SEU TIME DO CORAÇÃO** — R$ 19,95 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/50bgaBKue3)
+- **GRêMIO CHAVEIRO PERSONALIZADO COM SEU NOME E TIME DO CORAÇÃO** — R$ 19,95 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/4VfPzGMof0)
+
 - **Kit de utilidades domésticas para cozinha com 2 amoladores de facas + peneira em aço inox** — R$ 9,00 | 85% OFF. [Ver na Shopee](https://s.shopee.com.br/7pvqMXM0i3)
 - **Kit Colher de Silicone Linha Utensílios de cozinha Macio e Resistente Variáveis Utilidade Domestica** — R$ 19,39 | 63% OFF. [Ver na Shopee](https://s.shopee.com.br/70MjN0PBOw)
 - **Kit Descanso de Panela MDF Redondo Quadrado Octogonal Protetor para Mesa Antiderrapante Panela Travessa** — R$ 17,98 | 65% OFF. [Ver na Shopee](https://s.shopee.com.br/5VXvaFm9Fg)
