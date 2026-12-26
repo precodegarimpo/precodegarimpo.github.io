@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Alicate De Corte Rente Diagonal Zero 170 Azul Afiado Para Eletrônica Precisão Isolado Fios Plato 132** — R$ 24,18 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/115XorQbO0)
+- **Sérum Facial Ácido Hialurônico Anti-Idade Hidratação Intensa Suaviza Linhas de Expressão 20ml** — R$ 32,00 | 35% OFF. [Ver na Shopee](https://s.shopee.com.br/4fyriwHsK2)
+- **Quadro Decorativo Placas Harry Styles Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 16,99 | 35% OFF. [Ver na Shopee](https://s.shopee.com.br/5Av8JxMpPM)
+- **Quadros Decorativos Trio Gênios Da Tecnologia Escritório Sala Negócios Hall** — R$ 22,22 | 33% OFF. [Ver na Shopee](https://s.shopee.com.br/3VmuKnMJgh)
+- **Kit 3 Carimbos Aqui tem amor carimbo coração para decorar sacolas embalagem caixas tags pacote papel** — R$ 24,90 | 34% OFF. [Ver na Shopee](https://s.shopee.com.br/BWSMmAf35)
+
 - **Cabo USB Tipo B 5 Metros Impressora Scanner Interface de áudio Bateria Eletrônica Teclado Piano Premium** — R$ 9,90 | 73% OFF. [Ver na Shopee](https://s.shopee.com.br/9KkfkAusTS)
 - **Cabo USB Tipo B 5 metros para Impressora Scanner Multifuncional Bateria Eletrônica Teclado** — R$ 19,90 | 60% OFF. [Ver na Shopee](https://s.shopee.com.br/9V45wTuF8V)
 - **Suporte de Baba Eletrônica Para Berço Camera Yoosee 360 Giratória Baby Monitor VB603 Taktark Bm813 Intelbras IM4C** — R$ 22,90 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/8VBYkdy3A9)
