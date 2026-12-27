@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Descanso de Mesa para Travessa e Panela MDF Folha Monstera Kit Econômico Utilidade Doméstica** — R$ 11,90 | 68% OFF. [Ver na Shopee](https://s.shopee.com.br/2BHTc7haDR)
+- **Bolha Sabão Bolinha Festa Lembrancinha  Infantil Prenda  Bolha De Sabão Brinquedo Bastão Modelo Circulo Bacia Divertido** — R$ 14,89 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/7pvqMV5Htf)
+- **Pião Musical Luminoso Com Lançador Automatico Piao Com Luz e Som Laser Brinquedo Infantil para Meninos e Meninas KL80095** — R$ 25,00 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/1qehypi9ga)
+- **Brinquedo Montessori Minhoca Colorida de Madeira Educativo Articulado Coordenação Motora Infantil** — R$ 24,80 | 44% OFF. [Ver na Shopee](https://s.shopee.com.br/6fjsyM9jGK)
+- **Mola Maluca multicoloridas    Led  colorida com Gliter Colorida Brinquedo Kit Lembrancinha** — R$ 13,99 | 47% OFF. [Ver na Shopee](https://s.shopee.com.br/7VIzxt6YZZ)
+
 - **Alicate De Corte Rente Diagonal Zero 170 Azul Afiado Para Eletrônica Precisão Isolado Fios Plato 132** — R$ 24,18 | 45% OFF. [Ver na Shopee](https://s.shopee.com.br/115XorQbO0)
 - **Sérum Facial Ácido Hialurônico Anti-Idade Hidratação Intensa Suaviza Linhas de Expressão 20ml** — R$ 32,00 | 35% OFF. [Ver na Shopee](https://s.shopee.com.br/4fyriwHsK2)
 - **Quadro Decorativo Placas Harry Styles Quadro Discografia Album em MDF 30x20cm Full HD** — R$ 16,99 | 35% OFF. [Ver na Shopee](https://s.shopee.com.br/5Av8JxMpPM)
