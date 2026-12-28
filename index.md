@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Abridor De Latas E Garrafas Aço Inox Reforçado Combinado Universal Utilidades** — R$ 10,65 | 73% OFF. [Ver na Shopee](https://s.shopee.com.br/5qAsc1jGpt)
+- **Pote Organizador Flip 2 Litros Mulituso Odeio Bagunça, Mas Faço Xplast** — R$ 15,02 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/8fV3zEYU5G)
+- **Abridor Pote Vidro Tampa Metal Conserva Manual Universal Ajustável Abre Rápido Fácil** — R$ 23,25 | 67% OFF. [Ver na Shopee](https://s.shopee.com.br/8VBdmvZ7Q9)
+- **Peneira Inoxidável com 3 Peças 8, 10, 12  Peneira Coador Em Aço Inox Para Cozinha 3 Tamanhos ** — R$ 18,97 | 53% OFF. [Ver na Shopee](https://s.shopee.com.br/907uNqXDPI)
+- **Escorredor de Louças 12 Pratos Plástico Preto Escorredor Lousa Copos Talheres** — R$ 17,42 | 55% OFF. [Ver na Shopee](https://s.shopee.com.br/7pvwzhbemD)
+
 - **Descanso de Mesa para Travessa e Panela MDF Folha Monstera Kit Econômico Utilidade Doméstica** — R$ 11,90 | 68% OFF. [Ver na Shopee](https://s.shopee.com.br/2BHTc7haDR)
 - **Bolha Sabão Bolinha Festa Lembrancinha  Infantil Prenda  Bolha De Sabão Brinquedo Bastão Modelo Circulo Bacia Divertido** — R$ 14,89 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/7pvqMV5Htf)
 - **Pião Musical Luminoso Com Lançador Automatico Piao Com Luz e Som Laser Brinquedo Infantil para Meninos e Meninas KL80095** — R$ 25,00 | 52% OFF. [Ver na Shopee](https://s.shopee.com.br/1qehypi9ga)
