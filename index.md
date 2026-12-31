@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Espremedor Limão Manual Aço Inox Suco Citrico Produto Cozinha Utilidade Doméstica ProfissionaL** — R$ 16,85 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/AUwmlb8MIv)
+- **Bebedouro Eletrônico Polar - Preto - Natural E Gelada 220V** — R$ 522,92 | 48% OFF. [Ver na Shopee](https://s.shopee.com.br/3LTcERUq3P)
+- **Boneca Fofa Patins Dance Girl Brinquedo Musical Som Luzes Musical Com Luzes Coloridas** — R$ 47,88 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/9V4FZiqdCX)
+- **Topo de Bolo Parabéns Senninha - Topper Decoração Festa Infantil** — R$ 17,94 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/1BP7eR8lFw)
+- **Topo de Bolo Parabéns Circo - Topper Decoração Festa Infantil** — R$ 17,94 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/4VfZcYw4Um)
+
 - **Abridor De Latas E Garrafas Aço Inox Reforçado Combinado Universal Utilidades** — R$ 10,65 | 73% OFF. [Ver na Shopee](https://s.shopee.com.br/5qAsc1jGpt)
 - **Pote Organizador Flip 2 Litros Mulituso Odeio Bagunça, Mas Faço Xplast** — R$ 15,02 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/8fV3zEYU5G)
 - **Abridor Pote Vidro Tampa Metal Conserva Manual Universal Ajustável Abre Rápido Fácil** — R$ 23,25 | 67% OFF. [Ver na Shopee](https://s.shopee.com.br/8VBdmvZ7Q9)
