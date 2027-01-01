@@ -8,6 +8,12 @@ title: Preço de Garimpo | Ofertas
 
 ## Ofertas em destaque
 
+- **Prendedor Magnético De Cortina Acessórios De Cortina Prendedor De Cortina Laço Para Cortina 1 Uniade** — R$ 17,99 | 70% OFF. [Ver na Shopee](https://s.shopee.com.br/2gDx2w49HQ)
+- **Kit Completo Haskell Frizz Cancelado Haskell (5 Itens) | Tratamento Antifrizz com Óleo de Marula e  Lamelar Crystal** — R$ 225,29 | 54% OFF. [Ver na Shopee](https://s.shopee.com.br/9fNhNdH4WO)
+- **Volante Para Crianças Banco Traseiro Com Chave De Carro Pretend Driving Simulated Steering Wheel Toy Luz E Música** — R$ 83,79 | 51% OFF. [Ver na Shopee](https://s.shopee.com.br/5frYcQ2GYs)
+- **Blusa Térmica Feminina Flanelada – Segunda Pele com Alta Elasticidade e Tecnologia Fresh Dry** — R$ 40,20 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/6q3W0QABtm)
+- **Blusa Térmica Feminina Flanelada – Segunda Pele com Alta Elasticidade e Tecnologia Fresh Dry** — R$ 40,20 | 39% OFF. [Ver na Shopee](https://s.shopee.com.br/3LTdpzNW08)
+
 - **Espremedor Limão Manual Aço Inox Suco Citrico Produto Cozinha Utilidade Doméstica ProfissionaL** — R$ 16,85 | 50% OFF. [Ver na Shopee](https://s.shopee.com.br/AUwmlb8MIv)
 - **Bebedouro Eletrônico Polar - Preto - Natural E Gelada 220V** — R$ 522,92 | 48% OFF. [Ver na Shopee](https://s.shopee.com.br/3LTcERUq3P)
 - **Boneca Fofa Patins Dance Girl Brinquedo Musical Som Luzes Musical Com Luzes Coloridas** — R$ 47,88 | 40% OFF. [Ver na Shopee](https://s.shopee.com.br/9V4FZiqdCX)
